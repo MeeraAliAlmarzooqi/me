@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dino Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="dialog-container">
+        <!-- Start Menu -->
+        <div id="start-game-dialog">
+            <h1>How to play the game?</h1>
+            <h2>Are you ready to play this amazing game?</h2>
+            <h3>Press Space to jump<br>Cactuses will spawn!</h3>
+            <button id="start-game-button">Start Game</button>
+        </div>
+
+        <!-- Game Over Menu -->
+        <div id="game-dialog" style="display: none;">
+            <h1>Game Over!</h1>
+            <h3>Good job buddy! This is your score:</h3>
+            <h1><div id="dialog-score">0</div></h1>
+            <h2>High score:</h2>
+            <h1><div id="high-score-number">0</div></h1>
+            <button id="play-again">Play Again</button>
+        </div>
+    </div>
+
+    <div class="game-canvas">
+        <img src="ground.avif" class="ground">
+        <div class="dino-sprite"><img src="dinoSprite.png" class="dino"></div>
+        <div class="cactuses"></div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
+
+
+
+

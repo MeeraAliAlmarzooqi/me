@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(backround.webp);
+    height: 100vh;
+    overflow: hidden;
+    background-size: cover;
+}
+
+button {
+    background-color: rgb(125, 125, 221);
+    border: 2px solid rgb(90, 90, 184);
+    border-radius: 30px;
+    font-size: 20px;
+
+}
+
+#start-game-dialog {
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    width: 40rem;
+    justify-items: center;
+    align-items: center;
+    margin-left: 35%;
+
+}
+
+#game-dialog {
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    width: 40rem;
+    justify-items: center;
+    align-items: center;
+    margin-left: 35%;
+}
+
+.dino-sprite {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    bottom: 210px;
+    left: 150px;
+}
+
+.dino {
+    animation: 0.5s dino-animation steps(4) infinite;
+
+}
+
+.ground {
+    width: 100vw;
+    position: fixed;
+    bottom: 0;
+    height: 300px;
+
+}
+
+.game-canvas {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+}
+
+@keyframes dino-animation {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.cactus {
+    position: fixed;
+    bottom: 260px;
+    left: 120%;
+    width: 120px;
+}
